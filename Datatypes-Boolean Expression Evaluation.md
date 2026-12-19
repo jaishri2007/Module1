@@ -17,14 +17,21 @@ To write a Python program that evaluates and prints the results of boolean and a
 ## 💻 Program
 
 a = 0 == True
+
 b = False == False
+
 c = True + True
+
 d = False + 9
 
 print("a is", a)
+
 print("b is", b)
+
 print("c:", c)
+
 print("d:", d)
+
 ## Output
 <img width="125" height="110" alt="image" src="https://github.com/user-attachments/assets/a8f0a452-0cc8-4a9d-bd37-3e3bb34bed0c" />
 
