@@ -15,3 +15,4 @@ print('a')
 <img width="185" height="80" alt="image" src="https://github.com/user-attachments/assets/d02286bb-39ce-49b1-a98b-83c57f456d5e" />
 
 ## Result
+program is executed successfully
