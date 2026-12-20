@@ -28,3 +28,4 @@ print("Imaginary part:", x.imag)
 <img width="266" height="142" alt="image" src="https://github.com/user-attachments/assets/41f74ba5-326b-43e9-b8d0-5fd1bed82400" />
 
 ## Result
+program is executed successfully
